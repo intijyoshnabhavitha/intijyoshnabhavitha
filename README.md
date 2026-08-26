@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Jyoshna Inti 👋
 
-<!--
-**intijyoshnabhavitha/intijyoshnabhavitha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Artificial Intelligence & Machine Learning Student
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Currently pursuing B.Tech in Artificial Intelligence & Machine Learning
+- 🐍 Learning Python and Machine Learning
+- 📝 Exploring Natural Language Processing
+- 💡 Interested in Artificial Intelligence, Machine Learning, and Data Science
+- 🚀 Building projects and developing practical technical skills
+
+## 🛠️ Skills
+
+- Python
+- Java
+- C
+- Machine Learning
+- Natural Language Processing
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+## 🎯 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Natural Language Processing
+- Data Science
+
+## 🎯 Current Goals
+
+- Build practical AI/ML projects
+- Improve my programming skills
+- Gain internship experience
+- Develop a strong AI/ML portfolio
+
